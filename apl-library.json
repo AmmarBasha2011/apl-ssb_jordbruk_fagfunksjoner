@@ -1,0 +1,20 @@
+{
+  "name": "ssb_jordbruk_fagfunksjoner",
+  "package": "ssb-jordbruk-fagfunksjoner",
+  "version": "1.0.0",
+  "title": "مكتبة ssb_jordbruk_fagfunksjoner للغة APL",
+  "description": "مكتبة ssb_jordbruk_fagfunksjoner للغة APL. كلمات عربية للغة APL تلف حزمة ssb_jordbruk_fagfunksjoner.",
+  "entry": "ssb_jordbruk_fagfunksjoner_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ssb-jordbruk-fagfunksjoner"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ssb_jordbruk_fagfunksjoner"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ssb_jordbruk_fagfunksjoner"
+}
