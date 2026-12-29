@@ -1,3 +1,5 @@
+Last updated: 2026-12-26
+
 # مكتبة ssb_jordbruk_fagfunksjoner للغة APL
 
 مكتبة ssb_jordbruk_fagfunksjoner للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ssb_jordbruk_fagfunksjoner`.
